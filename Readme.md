@@ -1,4 +1,4 @@
-# Algorithm Visualizer — Web Pathfinding
+# Algorithm Visualizer
 
 This workspace contains a Tkinter sorting visualizer and a web-based pathfinding visualizer.
 
