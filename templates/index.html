@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pathfinding Visualizer</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div id="controls">
+      <h2>Sorting Visualizer</h2>
+      <div id="sortingControls" style="display:inline-block;margin-left:12px">
+        <label>Array Size: <input id="arrSize" type="range" min="5" max="120" value="30"/></label>
+        <label>Algorithm:
+          <select id="sortAlg">
+            <option value="bubble">Bubble</option>
+            <option value="insertion">Insertion</option>
+            <option value="selection">Selection</option>
+            <option value="merge">Merge</option>
+            <option value="quick">Quick</option>
+          </select>
+        </label>
+        <button id="shuffleBtn">Shuffle</button>
+        <button id="sortRunBtn">Start</button>
+      </div>
+    </div>
+
+    <canvas id="sortingCanvas"></canvas>
+
+    <script src="/static/sorting.js"></script>
+  </body>
+</html>
